@@ -53,7 +53,7 @@ class MainActivity : ComponentActivity() {
 
 fun calculateTax(amount: Double, taxRate: Double = 10.0, roundUp: Boolean): String {
     var tax = amount * taxRate / 100
-    if (roundUp) {
+    if (roundUp == true) {
         tax = kotlin.math.ceil(tax)
     }
     return NumberFormat.getCurrencyInstance().format(tax)
